@@ -1,0 +1,19 @@
+﻿Patches Applied
+===============
+
+Current status:
+- No local patch files are currently recorded for:
+  - FFmpegKit (com.mrljdx:ffmpeg-kit-full:6.1.4)
+  - AndroidLibRaw (com.github.dburckh:AndroidLibRaw:2.0.7)
+  - LAME (sources/lame-3.100)
+
+- LibreOffice runtime patches are release-dependent.
+  If a release distributes a patched runtime bundle, add patch/diff files in
+  this directory and reference them from libreoffice/BUILD_INFO.txt.
+
+When patching any covered component:
+1) Add patch files in this directory.
+2) Update manifests/lgpl_download_manifest.txt.
+3) Update the relevant BUILD_INFO.txt file.
+
+Last reviewed: 2026-03-29

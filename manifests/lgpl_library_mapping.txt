@@ -1,0 +1,63 @@
+﻿LGPL Libraries and Runtime Mapping
+=================================
+
+This file maps copyleft-covered distributed components to practical runtime
+packaging locations in FileConverter releases.
+
+A) FFmpegKit / FFmpeg (LGPL family)
+-----------------------------------
+Dependency:
+  com.mrljdx:ffmpeg-kit-full:6.1.4
+
+Typical packaged runtime location:
+- `lib/<abi>/` shared libraries from dependency packaging
+
+Compliance references:
+- external-required/ffmpeg-kit/downloads/
+- licenses/ffmpeg/
+- build-instructions-and-patches/ffmpeg-kit/BUILD_INFO.txt
+
+B) AndroidLibRaw (LGPL-2.1)
+---------------------------
+Dependency:
+  com.github.dburckh:AndroidLibRaw:2.0.7
+
+Typical packaged runtime location:
+- `lib/<abi>/` shared libraries from dependency packaging
+
+Compliance references:
+- external-required/androidlibraw/downloads/
+- build-instructions-and-patches/androidlibraw/BUILD_INFO.txt
+
+C) LAME (LGPL-2.0-or-later)
+---------------------------
+Built from source in this repository.
+
+Project/source locations:
+- sources/lame-3.100/
+- licenses/lame/COPYING.lame-3.100.txt
+
+Typical packaged runtime files:
+- `lib/<abi>/libmp3lame.so`
+- JNI wrapper library linked by app-native code
+
+D) LibreOffice Runtime Bundle (MPL/LGPL, when distributed)
+----------------------------------------------------------
+If runtime binaries are bundled in a release, typical locations are:
+- app assets path before packaging:
+  app/src/main/assets/libreoffice_runtime/<abi>/...
+- extracted runtime path on device:
+  files/libreoffice_runtime_extracted/<abi>/...
+- shared runtime payload path (if present):
+  files/libreoffice_runtime_extracted/common/...
+
+Compliance references (when distributed):
+- external-required/libreoffice/downloads/
+- build-instructions-and-patches/libreoffice/BUILD_INFO.txt
+
+Related files:
+- manifests/lgpl_download_manifest.txt
+- manifests/lgpl_source_offer.txt
+- notices/third_party_attributions.txt
+
+Not legal advice.

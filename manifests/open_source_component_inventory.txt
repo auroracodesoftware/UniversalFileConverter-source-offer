@@ -1,0 +1,40 @@
+﻿Open Source Component Inventory (Operational)
+=============================================
+
+This inventory complements notices/third_party_attributions.txt by grouping
+components by compliance action.
+
+A) Copyleft/source-offer components
+-----------------------------------
+Publish corresponding source/build/patch materials for distributed versions.
+
+- FFmpegKit / FFmpeg (com.mrljdx:ffmpeg-kit-full:6.1.4) - LGPL family
+- AndroidLibRaw (com.github.dburckh:AndroidLibRaw:2.0.7) - LGPL-2.1
+- LAME (libmp3lame, built from sources/lame-3.100) - LGPL-2.0-or-later
+- LibreOffice runtime bundle (if distributed) - MPL-2.0 / LGPLv3+
+
+B) Attribution-only OSS components
+----------------------------------
+Keep notices/license texts accurate for shipped artifacts.
+
+- Apache Commons Compress, Zip4j, XZ for Java
+- PdfBox-Android, Apache POI, docx4j
+- AndroidSVG, Coil
+- AndroidX/Jetpack and Media3
+- Kotlinx Serialization
+- Android-TiffBitmapFactory
+- Concentus, WOFF2 Android Decoder
+- OSS Licenses helper package
+- FLAC/Ogg/Vorbis
+
+C) Special/non-OSS terms
+------------------------
+- UnRAR license (RARLAB) and unrar-android wrapper
+- Google Mobile Ads SDK terms
+- Google UMP terms
+
+References:
+- manifests/lgpl_download_manifest.txt
+- manifests/lgpl_library_mapping.txt
+- manifests/lgpl_source_offer.txt
+- notices/third_party_attributions.txt

@@ -1,0 +1,16 @@
+﻿LibreOffice Runtime Build/Origin Info
+====================================
+
+Fill this file for releases that distribute LibreOffice runtime binaries.
+
+Record at minimum:
+- Runtime version/tag/revision used
+- Source origin URL(s)
+- Build environment/toolchain
+- Configure/build flags
+- Packaging steps for distributed bundle
+- Output file list and checksums
+- Patch files applied (reference PATCHES_APPLIED.txt)
+
+If your release does not distribute LibreOffice runtime binaries, leave this file
+as a template.

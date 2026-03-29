@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Android LibRaw</string>
+    <string name="open_failed">Open Failed</string>
+    <string name="map_failed">Read Failed</string>
+    <string name="decode_failed">Decode Failed</string>
+    <string name="settings">Settings</string>
+    <string name="auto_white_balance">Auto White Balance</string>
+    <string name="color_space">Color Space</string>
+    <string name="open">Open</string>
+
+    <string name="defaultColorSpace">1</string>
+    <string name="embedded_jpeg">Embedded JPEG</string>
+    <string name="raw_8_bit">Raw 8 bit</string>
+    <string name="raw_16_bit">Raw 16 bit</string>
+
+    <string-array name="colorSpaceValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <!--item>3</item-->
+        <item>4</item>
+        <!--item>5</item-->
+        <!--item>6</item-->
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+    <string-array name="colorSpaceNames">
+        <item>Disabled</item>
+        <item>sRGB</item>
+        <item>Adobe</item>
+        <!-- Not sure how to convert this as the data range is not [0-1]-->
+        <!--item>Wide RGB D65</item-->
+        <item>ProPhoto</item>
+        <!-- Not sure how to convert this as the data range is not [0-1]-->
+        <!--item>XYZ</item-->
+        <!-- Not sure how to convert this as the data range is not [0-1]-->
+        <!--item>ACES</item-->
+        <item>DCI-P3 D65</item>
+        <item>Rec. 2020</item>
+    </string-array>
+</resources>

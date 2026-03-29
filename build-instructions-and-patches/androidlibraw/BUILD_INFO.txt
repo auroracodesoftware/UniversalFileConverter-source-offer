@@ -1,0 +1,20 @@
+﻿AndroidLibRaw Build/Origin Info
+===============================
+Component: com.github.dburckh:AndroidLibRaw:2.0.7
+Consumed as: prebuilt JitPack artifact in app/build.gradle.kts
+
+Artifact coordinates:
+- Group: com.github.dburckh
+- Artifact: AndroidLibRaw
+- Version: 2.0.7
+
+Recommended source mirror for matching version:
+- Repository: https://github.com/dburckh/AndroidLibRaw
+- Release/tag: 2.0.7
+- Release commit shown upstream: 5e6471b96c0fb0528970c1f1412313d470f11491
+
+Important:
+- Prefer a recursive git checkout to capture submodules before packaging source.
+
+Update date:
+- 2026-03-27

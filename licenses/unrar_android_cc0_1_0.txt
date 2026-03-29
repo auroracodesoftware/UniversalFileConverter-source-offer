@@ -1,0 +1,10 @@
+CC0 1.0 Universal (CC0 1.0) - Creative Commons
+
+This project component is marked as CC0-1.0 by its author (public domain dedication).
+
+Official legal code:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Summary (not a substitute for the legal code):
+- No rights reserved.
+- You may copy, modify, distribute, and perform the work, even for commercial purposes, without asking permission.

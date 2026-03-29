@@ -1,0 +1,23 @@
+﻿LGPL Source Offer
+=================
+
+This repository is the public source-offer location for FileConverter releases.
+
+Public source-offer URL:
+  https://github.com/auroracodesoftware/UniversalFileConverter-source-offer
+
+For LGPL-covered components distributed with FileConverter (including
+FFmpegKit/FFmpeg, AndroidLibRaw, and LAME), this repository provides:
+- corresponding source code,
+- build/configuration notes,
+- local patch disclosures (if any), and
+- required license texts/notices.
+
+If a release bundles LibreOffice runtime binaries, corresponding source/build/
+patch materials and required notices for that exact runtime bundle are also
+published in this repository (or a clearly linked public location).
+
+Primary references:
+- manifests/lgpl_download_manifest.txt
+- manifests/lgpl_library_mapping.txt
+- notices/third_party_attributions.txt

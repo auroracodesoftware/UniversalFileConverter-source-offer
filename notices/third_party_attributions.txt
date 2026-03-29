@@ -1,0 +1,127 @@
+﻿THIRD-PARTY NOTICES
+
+This app includes third-party software components. The following notices are
+provided for attribution and licensing compliance.
+
+Apache Commons Compress
+License: Apache-2.0
+Project: https://commons.apache.org/proper/commons-compress/
+
+Zip4j (net.lingala.zip4j:zip4j)
+License: Apache-2.0
+Project: https://github.com/srikanth-lingala/zip4j
+
+XZ for Java (org.tukaani:xz)
+License: Public Domain
+Project: https://tukaani.org/xz/java.html
+
+FFmpegKit (com.mrljdx:ffmpeg-kit-full)
+License: LGPL-3.0
+Project: https://github.com/mrljdx/ffmpeg-kit
+LGPL source offer: manifests/lgpl_source_offer.txt
+LGPL download manifest: manifests/lgpl_download_manifest.txt
+
+PdfBox-Android (com.tom-roush:pdfbox-android)
+License: Apache-2.0
+Project: https://github.com/TomRoush/PdfBox-Android
+
+Apache POI (org.apache.poi:poi, poi-ooxml, poi-scratchpad)
+License: Apache-2.0
+Project: https://poi.apache.org/
+
+docx4j (org.docx4j:docx4j-core, docx4j-JAXB-ReferenceImpl)
+License: Apache-2.0
+Project: https://github.com/plutext/docx4j
+
+unrar-android (com.github.awxkee:unrar-android)
+License: CC0-1.0 (wrapper project; see text)
+Project: https://github.com/awxkee/unrar-android
+License text: licenses/unrar_android_cc0_1_0.txt
+
+UnRAR (RARLAB) embedded library
+License: UnRAR License (RARLAB; extraction only)
+Project: https://www.rarlab.com/
+License text: licenses/unrar_rarlab_unrar_license.txt
+
+Concentus (io.github.jaredmdobson:concentus)
+License: BSD-3-Clause style (Opus license)
+Project: https://github.com/lostromb/concentus
+
+Woff2 Android Decoder (io.github.khoben.woff2-android:decoder)
+License: Apache-2.0
+Project: https://github.com/khoben/woff2-android
+
+AndroidSVG (com.caverock:androidsvg)
+License: Apache-2.0
+Project: https://github.com/BigBadaboom/androidsvg
+
+Coil (io.coil-kt:coil-compose)
+License: Apache-2.0
+Project: https://github.com/coil-kt/coil
+
+AndroidX Media3 (androidx.media3:*)
+License: Apache-2.0
+Project: https://developer.android.com/jetpack/androidx/releases/media3
+
+AndroidX / Jetpack (Compose, Navigation, DataStore, WorkManager, Core KTX,
+Activity, Lifecycle, DocumentFile, ExifInterface, AppCompat)
+License: Apache-2.0
+Project: https://developer.android.com/jetpack/androidx
+
+Kotlinx Serialization (org.jetbrains.kotlinx:kotlinx-serialization-json)
+License: Apache-2.0
+Project: https://github.com/Kotlin/kotlinx.serialization
+
+Material Components for Android (com.google.android.material:material)
+License: Apache-2.0
+Project: https://github.com/material-components/material-components-android
+
+Android-TiffBitmapFactory (io.github.beyka:Android-TiffBitmapFactory)
+License: MIT
+Project: https://github.com/Beyka/Android-TiffBitmapFactory
+
+AndroidLibRaw (com.github.dburckh:AndroidLibRaw)
+License: LGPL-2.1
+Project: https://github.com/dburckh/AndroidLibRaw
+LGPL source offer: manifests/lgpl_source_offer.txt
+LGPL download manifest: manifests/lgpl_download_manifest.txt
+
+LibreOffice runtime backend (bundled runtime model)
+License: MPL-2.0 / LGPLv3+ (as distributed)
+Project: https://www.libreoffice.org/
+If your release distributes LibreOffice runtime binaries, publish corresponding source/build/patch
+materials for that exact runtime bundle per applicable licenses.
+
+Google Mobile Ads SDK (com.google.android.gms:play-services-ads)
+License: Google Play services / AdMob terms
+Docs: https://developers.google.com/admob/android
+Terms: https://developers.google.com/admob/terms
+
+User Messaging Platform (UMP) (com.google.android.ump:user-messaging-platform)
+License: Google APIs terms
+Docs: https://developers.google.com/admob/ump/android/quick-start
+Terms: https://developers.google.com/terms
+
+OSS Licenses (com.google.android.gms:play-services-oss-licenses)
+License: Apache-2.0
+Project: https://developers.google.com/android/guides/opensource
+
+LAME (MP3 encoder)
+License: LGPL-2.0-or-later
+Project: https://lame.sourceforge.io/
+
+FLAC
+License: BSD-3-Clause
+Project: https://xiph.org/flac/
+
+Ogg
+License: BSD-3-Clause
+Project: https://xiph.org/ogg/
+
+Vorbis
+License: BSD-3-Clause
+Project: https://xiph.org/vorbis/
+
+
+
+

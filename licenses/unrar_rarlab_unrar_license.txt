@@ -1,0 +1,19 @@
+UnRAR - free utility for RAR archives
+
+License for use and distribution of FREEWARE version
+
+The UnRAR utility is freeware. This means:
+
+1. All copyrights to RAR and the UnRAR utility are exclusively owned by the author - Alexander Roshal.
+
+2. The UnRAR utility may be used in any software to handle RAR archives without limitations free of charge.
+
+3. The UnRAR utility may be freely distributed. It is allowed to distribute UnRAR inside of other software packages.
+
+4. The RAR archiver and the UnRAR utility are distributed "AS IS". The author declines all warranties, expressed or implied.
+
+5. If you do not agree with terms of the license you must remove UnRAR from your storage devices and cease to use it.
+
+6. You are not allowed to use the UnRAR source code or its derivative works to develop a RAR compatible archiver (compression or creation of RAR archives). In other words, you are not allowed to reverse engineer the RAR compression algorithm.
+
+Copyright (c) Alexander Roshal.

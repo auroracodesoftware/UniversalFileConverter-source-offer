@@ -1,0 +1,67 @@
+﻿LGPL Download Manifest (Release Compliance)
+==========================================
+
+This manifest lists copyleft components used by FileConverter that require
+public source-offer/compliance publication for closed-source commercial
+distribution.
+
+For each covered component, publish the exact release-matching source payload,
+build/configuration notes, patch disclosures (if any), and required license
+texts/notices.
+
+1) FFmpegKit / FFmpeg
+---------------------
+Shipped dependency:
+  com.mrljdx:ffmpeg-kit-full:6.1.4
+
+Required publication payloads:
+- external-required/ffmpeg-kit/downloads/
+  (AAR/POM/sources + matching upstream source snapshot)
+- licenses/ffmpeg/
+- build-instructions-and-patches/ffmpeg-kit/BUILD_INFO.txt
+- build-instructions-and-patches/PATCHES_APPLIED.txt
+
+2) AndroidLibRaw
+----------------
+Shipped dependency:
+  com.github.dburckh:AndroidLibRaw:2.0.7
+
+Required publication payloads:
+- external-required/androidlibraw/downloads/
+  (recursive source mirror including required submodules)
+- build-instructions-and-patches/androidlibraw/BUILD_INFO.txt
+- build-instructions-and-patches/PATCHES_APPLIED.txt
+
+3) LAME (libmp3lame)
+--------------------
+Built from source in this repository:
+  sources/lame-3.100/
+
+Required publication payloads:
+- sources/lame-3.100/
+- licenses/lame/COPYING.lame-3.100.txt
+- build-instructions-and-patches/PATCHES_APPLIED.txt (if modified)
+
+4) LibreOffice Runtime Bundle (when distributed)
+-------------------------------------------------
+If a release bundles LibreOffice runtime binaries, also publish for that exact
+runtime bundle:
+- corresponding source code,
+- build/configuration instructions,
+- patch disclosures, and
+- required license texts/notices.
+
+Runtime payload location in this repository:
+  external-required/libreoffice/downloads/
+
+Related build notes file:
+  build-instructions-and-patches/libreoffice/BUILD_INFO.txt
+
+Release publication steps:
+1) Update this manifest for exact release versions.
+2) Ensure required files above are present and current.
+3) Publish repository updates publicly.
+4) Point app builds to this repository URL via:
+   -PLGPL_SOURCE_OFFER_URL=<public-url>
+
+Not legal advice.

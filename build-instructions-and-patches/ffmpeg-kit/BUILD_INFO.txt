@@ -1,0 +1,22 @@
+﻿FFmpegKit Build/Origin Info
+===========================
+Component: com.mrljdx:ffmpeg-kit-full:6.1.4
+Consumed as: prebuilt Maven artifact in app/build.gradle.kts
+
+Artifact coordinates:
+- Group: com.mrljdx
+- Artifact: ffmpeg-kit-full
+- Version: 6.1.4
+
+Project-side notes:
+- No local rebuild of ffmpeg-kit binaries is performed in this repo.
+- Local mirror includes ffmpeg source archive and LGPL license texts.
+
+Expected published companion files:
+- external-required/ffmpeg-kit/downloads/ffmpeg-kit-full-6.1.4.aar
+- external-required/ffmpeg-kit/downloads/ffmpeg-kit-full-6.1.4.pom
+- external-required/ffmpeg-kit/downloads/ffmpeg-kit-full-6.1.4-sources.jar
+- source snapshot archive from ffmpeg-kit upstream tag used by this version
+
+Update date:
+- 2026-03-27
